@@ -158,7 +158,7 @@ yfinance  # for data fetching
 
 1. **Clone the repository**:
 ```bash
-git clone https://github.com/ashwini0008/S-P-500-VOLATILITY-FORECASTING.git
+git clone https://github.com/k-rajdatta13/S-P-500-VOLATILITY-FORECASTING.git
 cd S-P-500-VOLATILITY-FORECASTING
 ```
 
